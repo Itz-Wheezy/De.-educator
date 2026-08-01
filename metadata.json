@@ -1,0 +1,6 @@
+{
+  "name": "EduMate Ghana AI",
+  "description": "Modern AI-powered education platform tailored for Ghanaian students across Primary, JHS, SHS, TVET, and University levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
